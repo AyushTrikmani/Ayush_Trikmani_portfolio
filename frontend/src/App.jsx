@@ -9,10 +9,11 @@ import Certifications from './components/Certifications';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import JobPortalDetails from './components/JobPortalDetails';
+import RagChatbotDetails from './components/RagChatbotDetails';
 
 function App() {
     const [theme, setTheme] = useState('dark');
-    const [view, setView] = useState('portfolio'); // 'portfolio' or 'job-portal'
+    const [view, setView] = useState('portfolio'); // 'portfolio', 'job-portal', or 'rag-chatbot'
 
     // Theme initialization
     useEffect(() => {
@@ -73,12 +74,16 @@ function App() {
                         <About />
                         <Experience />
                         <Skills />
-                        <Projects onViewDetails={() => setView('job-portal')} />
+                        <Projects onViewDetails={(detailView) => setView(detailView || 'job-portal')} />
                         <Certifications />
                         <Contact />
                     </main>
                     <Footer />
                 </>
+            ) : view === 'rag-chatbot' ? (
+                <main>
+                    <RagChatbotDetails onBack={() => { setView('portfolio'); }} />
+                </main>
             ) : (
                 <main>
                     <JobPortalDetails onBack={() => { setView('portfolio'); }} />

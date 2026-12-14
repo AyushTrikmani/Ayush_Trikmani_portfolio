@@ -12,19 +12,21 @@ const Projects = ({ onViewDetails }) => {
             tags: ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'Python', 'FastAPI'],
             link: '#',
             btnText: 'Project Details',
-            isModal: true
+            isModal: true,
+            detailView: 'job-portal'
         },
         {
             title: 'Personal Knowledge-Based RAG Chatbot',
-            desc: 'A Retrieval-Augmented Generation (RAG) application answering questions from personal and project documentation. Includes a PDF and Markdown ingestion pipeline with text chunking and semantic embeddings, Pinecone vector storage for 261 chunks, and Groq-hosted LLM responses with source attribution.',
+            desc: 'A CLI-based Retrieval-Augmented Generation (RAG) assistant in Python answering questions from personal and project documentation. Uses pypdf & Markdown ingestion, 1000-char chunking, local all-MiniLM-L6-v2 embeddings (384-dim), Pinecone vector storage (261 chunks), and Groq-hosted LLM responses with source attribution.',
             bannerClass: 'project-banner project-banner-rag',
             image: null,
             imageAlt: 'Personal Knowledge-Based RAG Chatbot architecture',
             iconClass: 'fas fa-robot',
             tags: ['Python', 'Pinecone', 'Sentence Transformers', 'Groq', 'RAG'],
-            link: 'https://github.com/AyushTrikmani?tab=repositories',
-            btnText: 'View on GitHub',
-            isModal: false
+            link: '#',
+            btnText: 'View Details',
+            isModal: true,
+            detailView: 'rag-chatbot'
         },
         {
             title: 'Online Pharmacy & Lab Test Booking Platform',
@@ -76,7 +78,7 @@ const Projects = ({ onViewDetails }) => {
                                 </div>
                                 {project.isModal ? (
                                     <StarfieldButton 
-                                        onClick={onViewDetails}
+                                        onClick={() => onViewDetails(project.detailView)}
                                         style={{ marginTop: '1.2rem' }}
                                         addIcon={true}
                                         icon={{
