@@ -2,9 +2,9 @@ import { useState, useEffect, useRef } from 'react';
 import StarfieldButton from './StarfieldButton';
 
 const ROLES = [
-    'MERN Stack Developer',
-    'React.js Developer',
+    'AI & Full-Stack Developer',
     'Full-Stack Developer',
+    'React.js Developer',
 ];
 
 const Hero = () => {
@@ -74,10 +74,11 @@ const Hero = () => {
 
                         <p>
                             Computer Engineering graduate (AIT, 2026) with internship experience at
-                            Krupa Info Services. I build complete full-stack products — job boards
-                            with AI mock interviews, healthcare booking platforms, and computer
-                            vision defect-detection systems — using React, Node.js, Express,
-                            PostgreSQL, MongoDB, and Python (FastAPI).
+                            Krupa Info Services and Tamizhan Skills. I build practical AI and
+                            full-stack applications — including a Retrieval-Augmented Generation
+                            (RAG) chatbot (Python, Sentence Transformers, Pinecone, Groq), an
+                            AI-powered job portal, a healthcare booking platform, and a computer
+                            vision defect-detection system.
                         </p>
 
                         <div className="social-icons">

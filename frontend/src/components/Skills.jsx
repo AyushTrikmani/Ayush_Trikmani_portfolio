@@ -3,14 +3,24 @@ import React from 'react';
 const Skills = () => {
     const skillCategories = [
         {
-            title: 'Technical Skills',
+            title: 'Programming & Frontend',
             icon: 'fas fa-laptop-code',
-            skills: ['HTML', 'CSS', 'JavaScript', 'Python', 'React.js', 'MySQL', 'UI/UX Design']
+            skills: ['Python', 'JavaScript', 'HTML', 'CSS', 'React.js']
         },
         {
-            title: 'Tools & Technologies',
+            title: 'Databases',
+            icon: 'fas fa-database',
+            skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Pinecone (Vector DB)']
+        },
+        {
+            title: 'AI & Generative AI',
+            icon: 'fas fa-robot',
+            skills: ['RAG', 'Prompt Engineering', 'Sentence Transformers']
+        },
+        {
+            title: 'Automation & Tools',
             icon: 'fas fa-tools',
-            skills: ['RESTful APIs', 'Git', 'GitHub', 'n8n', 'RAG']
+            skills: ['n8n', 'Git', 'GitHub']
         },
         {
             title: 'Soft Skills',

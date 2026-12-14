@@ -11,7 +11,7 @@ const Footer = () => {
                 <div className="gf-ultimate-col gf-footer-about">
                     <h2 className="footer-logo-gradient">Ayush Trikmani</h2>
                     <p className="footer-tagline">
-                        MERN Stack Developer & Computer Engineering Graduate. Specialized in building secure, high-performance web applications and automated AI workflows.
+                        AI & Full-Stack Developer & Computer Engineering Graduate. Specialized in building scalable web applications, RAG systems, and practical Generative AI solutions.
                     </p>
                     <div className="status-badge-container">
                         <span className="status-pulse-dot"></span>

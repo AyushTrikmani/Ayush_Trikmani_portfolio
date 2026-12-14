@@ -894,7 +894,7 @@ body.light-mode .cert-credential-badge {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 3rem;
     width: 100%;
 }
@@ -959,7 +959,7 @@ body.light-mode .cert-credential-badge {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
     gap: 3rem;
 }
 
@@ -1019,6 +1019,10 @@ body.light-mode .cert-credential-badge {
 
 .project-banner-defect {
     background: linear-gradient(135deg, #4f3327, #d97845);
+}
+
+.project-banner-rag {
+    background: linear-gradient(135deg, #3a241b, var(--primary-color));
 }
 
 .project-banner i {

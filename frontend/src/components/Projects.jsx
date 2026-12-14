@@ -4,7 +4,7 @@ const Projects = ({ onViewDetails }) => {
     const projectsList = [
         {
             title: 'Job Portal Web Application',
-            desc: 'A comprehensive full-stack job board with role-based access for job seekers, recruiters, and admins. Supports resume uploads, job postings, applications, real-time candidate-recruiter messaging, payment flow, and a Python (FastAPI) AI microservice for mock interviews and aptitude tests.',
+            desc: 'A full-stack job portal (PERN stack) with role-based access for job seekers, recruiters, and admins, supporting job postings, applications, resume uploads, and real-time messaging. Integrated a subscription/payment flow and a Python (FastAPI) microservice for AI-based mock interviews and aptitude test scoring.',
             bannerClass: 'project-banner project-banner-job project-banner-image',
             image: '/upyourjob-preview.png',
             imageAlt: 'UpYourJob job search platform homepage preview',
@@ -15,8 +15,20 @@ const Projects = ({ onViewDetails }) => {
             isModal: true
         },
         {
-            title: 'Online Pharmacy & Lab Test Booking',
-            desc: 'A MERN stack healthcare platform for medicine browsing and lab test booking. Features categorized product catalogs, lab packages, and admin workflows for technician assignment, home sample collection tracking, result entry, and digital reports. Note: Hosted on a free server; email notification services are simulated due to SMTP server limitations on free hosting tiers.',
+            title: 'Personal Knowledge-Based RAG Chatbot',
+            desc: 'A Retrieval-Augmented Generation (RAG) application answering questions from personal and project documentation. Includes a PDF and Markdown ingestion pipeline with text chunking and semantic embeddings, Pinecone vector storage for 261 chunks, and Groq-hosted LLM responses with source attribution.',
+            bannerClass: 'project-banner project-banner-rag',
+            image: null,
+            imageAlt: 'Personal Knowledge-Based RAG Chatbot architecture',
+            iconClass: 'fas fa-robot',
+            tags: ['Python', 'Pinecone', 'Sentence Transformers', 'Groq', 'RAG'],
+            link: 'https://github.com/AyushTrikmani?tab=repositories',
+            btnText: 'View on GitHub',
+            isModal: false
+        },
+        {
+            title: 'Online Pharmacy & Lab Test Booking Platform',
+            desc: 'A MERN stack healthcare platform for medicine browsing and lab test booking with categorized catalogs and test packages. Built workflows for technician assignment, home sample collection tracking, result entry, digital lab reports, and secure admin management of inventory, technicians, and test catalogs.',
             bannerClass: 'project-banner project-banner-pharmacy project-banner-image',
             image: '/swasthya-pharma-preview.png',
             imageAlt: 'Swasthya Pharma homepage preview',
@@ -27,8 +39,8 @@ const Projects = ({ onViewDetails }) => {
             isModal: false
         },
         {
-            title: 'Tile Surface Defect Detection',
-            desc: 'An AI-powered computer vision system designed to automate quality control in ceramic tile manufacturing units. Utilizes deep learning and OpenCV to identify and classify cracks, discoloration, and scratches on tile surfaces in real-time.',
+            title: 'Surface Defect Detection for Ceramic Tiles',
+            desc: 'An AI-based computer vision system built to identify and classify surface defects from ceramic tile images, supporting automated quality control in Morbi ceramic tile manufacturing units.',
             bannerClass: 'project-banner project-banner-defect project-banner-image',
             image: '/tile-defect-preview.png',
             imageAlt: 'AI Ceramic Tile Inspector app preview',
