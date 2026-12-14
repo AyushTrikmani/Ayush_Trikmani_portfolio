@@ -2127,6 +2127,8 @@ body.light-mode .hero-badge {
     border: 1px solid var(--border-color);
     padding: 2.5rem;
     border-radius: 1.5rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
     transition: transform 0.3s, border-color 0.3s;
 }
 
@@ -2293,6 +2295,8 @@ body.light-mode .hero-badge {
     border: 1px solid var(--border-color);
     padding: 3rem;
     border-radius: 1.5rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 .api-group h4 {
@@ -2309,16 +2313,23 @@ body.light-mode .hero-badge {
 }
 
 .api-group ul li {
-    font-size: 1.35rem;
-    margin-bottom: 1.2rem;
-    display: flex;
-    align-items: flex-start;
-    gap: 1rem;
-    line-height: 1.5;
+    position: relative;
+    padding-left: 2.2rem;
+    font-size: 1.4rem;
+    margin-bottom: 1.3rem;
+    line-height: 1.65;
+    color: var(--muted-text);
+}
+
+.api-group ul li:last-child {
+    margin-bottom: 0;
 }
 
 .api-group ul li::before {
     content: '→';
+    position: absolute;
+    left: 0;
+    top: 0;
     color: var(--accent-color);
     font-weight: bold;
 }
@@ -2329,6 +2340,7 @@ body.light-mode .hero-badge {
     border-radius: 0.4rem;
     color: var(--accent-color);
     font-family: monospace;
+    overflow-wrap: anywhere;
 }
 
 /* Code box styles */
